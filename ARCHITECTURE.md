@@ -218,6 +218,7 @@ sets into SpriteKit nodes.
 | Week 12 | Synchronised start, leaderboard, authentication; dual storage, conflict resolution and cross-device progress; the MetricsAPI and its three engines; the Player screen |
 | 15–22 Apr | Final week: polish, fixes and the final report |
 | Mar 2025 | Privacy policy prepared for an App Store release |
+| Nov 2026 | Released on the App Store as [Tiny Frontline](https://apps.apple.com/app/id6833576038), single-player |
 
 ## 13. Known issues and lessons
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# TowerForge
+# TowerForge (Tiny Frontline)
 
 **A real-time multiplayer tower-defence game for iPad, built in Swift with SpriteKit and Firebase.**<br>
 An entity–component–system game engine, online multiplayer, three game modes, and a metrics
@@ -17,7 +17,7 @@ and progress system that follows the player across devices. Built by a team of f
 [![XCTest](https://img.shields.io/badge/XCTest-147EFB?logo=xcode&logoColor=white)](https://developer.apple.com/documentation/xctest)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ios.yml)
 [![SwiftLint](https://img.shields.io/badge/SwiftLint-F05138?logo=swift&logoColor=white)](https://realm.github.io/SwiftLint/)
-[![App Store](https://img.shields.io/badge/App%20Store-publishing%20pending-lightgrey?logo=appstore&logoColor=white)](#app-store)
+[![App Store](https://img.shields.io/badge/App%20Store-Tiny%20Frontline-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/app/id6833576038)
 
 ![Commits](https://img.shields.io/badge/my%20commits-250-555?style=flat-square&logo=git&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-12.2k%20lines%20(team)-555?style=flat-square)
@@ -42,6 +42,21 @@ and progress system that follows the player across devices. Built by a team of f
 </p>
 <p align="center"><sub>Start screen · Death Match against the AI · Player screen with ranks, achievements and missions (iPad simulator)</sub></p>
 
+## <img src="docs/images/app-store-icon.png" alt="" height="32" align="center"> App Store
+
+TowerForge is on the App Store as **[Tiny Frontline](https://apps.apple.com/app/id6833576038)**: free, for iPad (iPadOS 16+),
+in every region except mainland China. Released 18 Nov 2026.
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6833576038"><img alt="Download on the App Store" src="docs/images/download-on-the-app-store.svg" height="54" /></a>
+</p>
+
+The store version is **single-player**, against the AI. Online multiplayer, accounts and the
+leaderboard need the team's Firebase project, so they stay in the source but are left out of the
+store build: the branch [`release/app-store`](https://github.com/sp4ce-cowboy/TowerForge/tree/release/app-store),
+with the new name and logo and *Bravery Run* (CC0) as the music. It collects no data
+([privacy policy](PRIVACY.md)).
+
 ## At a glance
 
 | | |
@@ -51,7 +66,7 @@ and progress system that follows the player across devices. Built by a team of f
 | **Recognition** | [3rd prize](docs/images/steps-2024-3rd-prize.jpg) in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS), 17 Apr 2024: [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4), [trailer](https://youtu.be/VvzcrGrfUsE), [course project page](https://cs3217-2324.github.io/group-project-tower-forge/) |
 | **Team** | [Keith Gan](https://github.com/keith-gan), [Phua Zheng Ze](https://github.com/zheng-ze), [Rubesh Suresh](https://github.com/sp4ce-cowboy), [Vanessa Mae](https://github.com/Vanessamae23) |
 | **My role** | The game engine and ECS systems layer; the StorageAPI (local and cloud persistence with conflict resolution, cross-device progress); the MetricsAPI (statistics, achievements, missions, ranks) and the Player screen; the sound manager; power-ups with Keith; CI/CD, SwiftLint and the GitHub setup |
-| **Status** | Complete; App Store release (single-player first) pending |
+| **Status** | Complete; on the App Store as [Tiny Frontline](https://apps.apple.com/app/id6833576038) (single-player, free, iPad) since Nov 2026 |
 
 ## The course
 
@@ -177,13 +192,6 @@ Hours per week (2024)                  My commits per week (merges excluded)
 - Built the Player screen in UIKit: rank progression from Private to General with an XP bar and a character that changes with rank, live career statistics (kills, deaths, K/D ratio, games, XP), and achievement and mission lists driven by the inference engines.
 - Implemented sync flows aware of Firebase Authentication (first login, re-login on a new device, logout) and an AVFoundation sound manager. Co-built the power-ups, implemented as event transformations that rewrite queued game events.
 - Set up the team's CI on GitHub Actions (xcodebuild build and simulator tests on every push and pull request) and SwiftLint, for a team that worked across 25 branches and 82 pull requests.
-
-## App Store
-
-Publishing on the App Store is **pending**. The first release will be **single-player**
-(against the AI), with online multiplayer and accounts to follow. The game runs on iPad
-(iPadOS 16+), and a [privacy policy](privacy-policy.md) is prepared. The release is planned
-once an Apple Developer Program membership is in place.
 
 ## Getting started
 
