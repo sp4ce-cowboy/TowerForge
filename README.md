@@ -2,9 +2,10 @@
 
 # TowerForge (Tiny Frontline)
 
-**A real-time multiplayer tower-defence game for iPad, built in Swift with SpriteKit and Firebase.**<br>
-An entity–component–system game engine, online multiplayer, three game modes, and a metrics
-and progress system that follows the player across devices. Built by a team of four for NUS CS3217.
+**A real-time multiplayer entity–component–system engine in Swift, with offline-first Firebase sync.**<br>
+An event-driven game engine on SpriteKit, online multiplayer, an analytics and progression system that
+follows the player across devices, and a lane-based tower-defence game on top, shipped on the App Store
+as Tiny Frontline. Built by a team of four for NUS CS3217.
 
 **[3rd prize](docs/images/steps-2024-3rd-prize.jpg), CS3217 category, at NUS's 24th Term Project Showcase (STePS), April 2024** · [Trailer](https://youtu.be/VvzcrGrfUsE)
 
@@ -61,7 +62,7 @@ with the new name and logo and *Bravery Run* (CC0) as the music. It collects no 
 
 | | |
 |---|---|
-| **What** | A lane-based tower-defence game: spend coins to send units and build towers, push into the enemy base, protect your own. Play against an AI or anyone online |
+| **What** | An entity–component–system engine for real-time multiplayer play, and the lane-based tower-defence game it runs: spend coins to send units and build towers, push into the enemy base, protect your own. Play against an AI or anyone online |
 | **Context** | NUS [CS3217](https://cs3217.github.io/cs3217-docs/) *Software Engineering on Modern Application Platforms*, final team project, Mar – Apr 2024 |
 | **Recognition** | [3rd prize](docs/images/steps-2024-3rd-prize.jpg) in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS), 17 Apr 2024: [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4), [trailer](https://youtu.be/VvzcrGrfUsE), [course project page](https://cs3217-2324.github.io/group-project-tower-forge/) |
 | **Team** | [Keith Gan](https://github.com/keith-gan), [Phua Zheng Ze](https://github.com/zheng-ze), [Rubesh Suresh](https://github.com/sp4ce-cowboy), [Vanessa Mae](https://github.com/Vanessamae23) |
@@ -185,8 +186,8 @@ Hours per week (2024)                  My commits per week (merges excluded)
 
 **Skills:** Swift · SpriteKit · UIKit · entity–component–system architecture · Firebase (Realtime Database, Authentication) · offline-first sync and conflict resolution · event-driven design · SOLID · AVFoundation · GitHub Actions CI · SwiftLint · team development (4 developers)
 
-- Co-built TowerForge, a real-time multiplayer iPad tower-defence game in Swift, SpriteKit and Firebase, in a team of four; it won 3rd prize in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS, April 2024).
-- Engineered offline-first player progress for TowerForge, a multiplayer iPad game in Swift. Statistics persist locally (Codable, FileManager) and sync to Firebase Realtime Database with player, device and timestamp metadata. Three pluggable conflict-resolution strategies merge progress across devices on login.
+- Co-built TowerForge, a real-time multiplayer entity–component–system engine and tower-defence game in Swift, SpriteKit and Firebase, in a team of four; it won 3rd prize in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS, April 2024).
+- Engineered offline-first player progress for TowerForge, a real-time multiplayer engine in Swift. Statistics persist locally (Codable, FileManager) and sync to Firebase Realtime Database with player, device and timestamp metadata. Three pluggable conflict-resolution strategies merge progress across devices on login.
 - Designed an event-driven metrics system: game events feed a statistics engine, and pluggable inference engines behind one protocol read the same statistics to drive achievements, missions and an eight-tier rank system. New goal types need no new storage (Single Responsibility and Open–Closed).
 - Built the game engine and systems layer of a SpriteKit entity–component–system codebase shared by four developers. Systems can be toggled and are stepped every frame by a system manager, and a protocol-backed engine reports results through delegates.
 - Built the Player screen in UIKit: rank progression from Private to General with an XP bar and a character that changes with rank, live career statistics (kills, deaths, K/D ratio, games, XP), and achievement and mission lists driven by the inference engines.
