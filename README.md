@@ -7,7 +7,7 @@ An event-driven game engine on SpriteKit, online multiplayer, an analytics and p
 follows the player across devices, and a lane-based tower-defence game on top, shipped on the App Store
 as Tiny Frontline. Built by a team of four for NUS CS3217.
 
-**[3rd prize](docs/images/steps-2024-3rd-prize.jpg), CS3217 category, at NUS's 24th Term Project Showcase (STePS), April 2024** · [Trailer](https://youtu.be/VvzcrGrfUsE)
+**[3rd prize](https://uvents.nus.edu.sg/event/24th-steps/result), CS3217 category, at NUS's 24th Term Project Showcase (STePS), April 2024** · [Trailer](https://youtu.be/VvzcrGrfUsE)
 
 [![Swift](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)](https://www.swift.org/documentation/)
 [![SpriteKit](https://img.shields.io/badge/SpriteKit-000000?logo=apple&logoColor=white)](https://developer.apple.com/documentation/spritekit)
@@ -23,7 +23,7 @@ as Tiny Frontline. Built by a team of four for NUS CS3217.
 ![Commits](https://img.shields.io/badge/my%20commits-250-555?style=flat-square&logo=git&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-12.2k%20lines%20(team)-555?style=flat-square)
 [![WakaTime](https://img.shields.io/badge/WakaTime-105%20h-555?style=flat-square&logo=wakatime&logoColor=white)](https://wakatime.com)
-[![STePS](https://img.shields.io/badge/STePS%202024-3rd%20prize-555?style=flat-square)](docs/images/steps-2024-3rd-prize.jpg)
+[![STePS](https://img.shields.io/badge/STePS%202024-3rd%20prize-555?style=flat-square)](https://uvents.nus.edu.sg/event/24th-steps/result)
 
 </div>
 
@@ -64,7 +64,7 @@ with the new name and logo and *Bravery Run* (CC0) as the music. It collects no 
 |---|---|
 | **What** | An entity–component–system engine for real-time multiplayer play, and the lane-based tower-defence game it runs: spend coins to send units and build towers, push into the enemy base, protect your own. Play against an AI or anyone online |
 | **Context** | NUS [CS3217](https://cs3217.github.io/cs3217-docs/) *Software Engineering on Modern Application Platforms*, final team project, Mar – Apr 2024 |
-| **Recognition** | [3rd prize](docs/images/steps-2024-3rd-prize.jpg) in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS), 17 Apr 2024: [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4), [trailer](https://youtu.be/VvzcrGrfUsE), [course project page](https://cs3217-2324.github.io/group-project-tower-forge/) |
+| **Recognition** | [3rd prize](https://uvents.nus.edu.sg/event/24th-steps/result) in the CS3217 category at NUS's 24th School of Computing Term Project Showcase (STePS), 17 Apr 2024: [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4), [trailer](https://youtu.be/VvzcrGrfUsE), [course project page](https://cs3217-2324.github.io/group-project-tower-forge/) |
 | **Team** | [Keith Gan](https://github.com/keith-gan), [Phua Zheng Ze](https://github.com/zheng-ze), [Rubesh Suresh](https://github.com/sp4ce-cowboy), [Vanessa Mae](https://github.com/Vanessamae23) |
 | **My role** | The game engine and ECS systems layer; the StorageAPI (local and cloud persistence with conflict resolution, cross-device progress); the MetricsAPI (statistics, achievements, missions, ranks) and the Player screen; the sound manager; power-ups with Keith; CI/CD, SwiftLint and the GitHub setup |
 | **Status** | Complete; on the App Store as [Tiny Frontline](https://apps.apple.com/app/id6833576038) (single-player, free, iPad) since Nov 2026 |
@@ -87,7 +87,7 @@ proposal, two sprints with written reports, and a final report. TowerForge is th
 
 TowerForge was shown at NUS School of Computing's 24th Term Project Showcase (STePS) on
 17 April 2024, and won **3rd prize** in the CS3217 category
-([results](docs/images/steps-2024-3rd-prize.jpg), [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4)).
+([results](https://uvents.nus.edu.sg/event/24th-steps/result), [showcase entry](https://uvents.nus.edu.sg/event/24th-steps/module/CS3217/project/4)).
 
 <p align="center">
   <img width="38%" alt="TowerForge's poster for the 24th STePS" src="docs/images/steps-2024-poster.png" />
